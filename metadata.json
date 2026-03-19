@@ -1,0 +1,5 @@
+{
+  "name": "McDonald's India - Crave & Order",
+  "description": "A high-converting McDonald's ordering platform for Indian users featuring smart AI recommendations, mobile-first design, and seamless checkout.",
+  "requestFramePermissions": ["geolocation"]
+}
